@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Workshop Worklog",
+    "slug": "workshop-worklog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "workshopworklog",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "package": "com.mobilecomputing.workshopworklog"
+    },
+    "ios": {
+      "bundleIdentifier": "com.mobilecomputing.workshopworklog"
+    }
+  }
+}
